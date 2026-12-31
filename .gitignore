@@ -1,2 +1,10 @@
 .agent-doc/
 .tsift/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials.json
+client_secret*.json
